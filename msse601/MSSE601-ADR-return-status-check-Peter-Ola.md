@@ -43,3 +43,43 @@ Week owned: Week 4 – User Interface Design. Evidence: Week 4 UI Design, Sectio
 Requirements reference: Week 3 Requirements Specification, FR-03 (rental eligibility) and FR-06/NFR-03 (stale telemetry). These requirements provide the constraints for the Week 4 design.
 
 AI contribution: Gemini 1.5 Pro supported the Week 4 user-journey gap analysis. I added explicit failure/error cases and confirmation when Available conflicts with active telemetry fault codes, as recorded in Section 6, Entry 2. ChatGPT assisted with drafting and editing this record.
+
+---
+
+## MSSE 610 — December 7, 2026
+
+Separate test assumptions from owner requirements: FR-22 workshop capacity
+
+### 1. Context
+
+In Week 6, I owned Sections 1–3 and coordinated the Inspection and Trace deliverable. FR-22 had developed from Week 4 story S-13 into the Week 5 workshop-capacity rule: preserve an owner-adjustable reserve, initially 25%, and accept bookings only in calendar months the owner has opened. Owner answers A18 and A23 supported that policy, but each store’s total daily bay hours remained unconfirmed. An AI-generated test assumed eight bay hours, making the missing capacity value look settled.
+
+### 2. Options
+
+Option A — Treat eight bay hours as the requirement. This would give the boundary test an immediate numerical pass condition, but impose a capacity value the owner had not supplied.
+
+Option B — Keep eight hours only as a labeled test fixture. Preserve the owner’s reserve policy, clarify its daily-capacity basis and leave actual store capacity pending owner confirmation.
+
+### 3. Decision
+
+I chose Option B. I rejected the eight-hour figure as an owner requirement and recorded it as a test assumption in my Week 6 AI Use Record. My proposed change W6-P06 clarified that the reserve is measured against the store’s total bay hours for that day, retained the calendar-month policy and left daily bay hours for the owner to confirm.
+
+### 4. Reasoning
+
+A percentage cannot determine a booking limit without a capacity denominator. The generated example exposed a gap; it did not establish the shop’s actual operating capacity. The Week 5 lecture required unsourced numbers to be labeled as assumptions, and Week 6 taught us to repair a requirement when a generated test invents missing information. This follows SWEBOK Chapter 1 §5.1 on reviewing invalid assumptions and lack of clarity, while §7.4 supports keeping the owner-adjustable policy tolerant of change.
+
+### 5. Consequences
+
+The choice adds an owner follow-up and requires capacity data, reserve configuration and boundary tests to stay aligned. It prevents us from claiming acceptance against the shop’s real capacity until that information is confirmed; the Week 6 tests were proposals, not executed tests. The Week 7 recommendation retains FR-22/Q06 despite half the budget and a launch four weeks earlier, so the uncertainty remains work to resolve rather than a saving. I would revisit daily capacity and the permitted adjustment range with the owner, then trace any approved change through scheduling and tests before launch.
+
+### Evidence and ownership
+
+* Week owned: Week 6. Inspection and Trace → Section 3: Tests That Expose Untestable Requirements, FR-22 entry. Team Records → Named Ownership (Peter Olayiwola), Requirements Change Log entry W6-P06, and AI Use Record → Peter Olayiwola → “Excerpt of what came back” and “Kept, changed or rejected, and why” document the eight-hour test assumption and requirement rewrite.
+
+* Reflection: Week 6 Individual Reflection, §2 and the “FR-22 test number (8 bay hours)” decision row, dated November 29, first record this choice.
+
+* Team communication: my November 29 Slack exchange with Carolann records coordination of inspection labels and the final submission check; it corroborates my integration role, not owner approval of capacity.
+
+* Week 7 follow-through: Change Impact Analysis, §2 keeps FR-22/Q06; §8 identifies daily bay hours and the adjustment range as unresolved.
+
+* AI contribution: Claude generated the boundary-test example; I kept the useful test logic, rejected eight hours as an owner figure and recorded the missing information. ChatGPT assisted with organizing this portfolio draft.
