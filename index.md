@@ -9,6 +9,6 @@
 
 [Team package maintained by Carolann Mora](https://github.com/morac32/msse-portfolio/tree/main/golden-bike-shop)
 
-NCM Innovators: Minnette Johnson, Carolann Mora and Peter Olayiwola. My full v2.0 package copy will be added for the end-of-Week-8 portfolio requirement.
+NCM Innovators: Minnette Johnson, Carolann Mora and Peter Olayiwola. My complete [v2.0 package and handover](golden-bike-shop/README.md) are published here for the Week 8 portfolio requirement.
 
 [Repository overview](README.md)

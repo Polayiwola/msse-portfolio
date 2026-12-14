@@ -15,7 +15,7 @@ The existing MSSE 601 record was imported on December 7, 2026. Its original word
 
 Team: NCM Innovators — Minnette Johnson, Carolann Mora and Peter Olayiwola.
 
-Driver D1 improves staff inventory search, filtering, rentability and location across four stores. Team deliverables are maintained in [Carolann’s team repository](https://github.com/morac32/msse-portfolio/tree/main/golden-bike-shop). This repository currently publishes my individual decision record; the complete v2.0 design-package copy is an end-of-Week-8 portfolio task.
+Driver D1 improves staff inventory search, filtering, rentability and location across four stores. Team deliverables are maintained in [Carolann’s team repository](https://github.com/morac32/msse-portfolio/tree/main/golden-bike-shop). The complete v2.0 portfolio copy is published in [golden-bike-shop](golden-bike-shop/README.md), including the baseline, v2.0 package, records, presentation and change log. The package documents requirements and planned checks; it does not establish passed tests or launch readiness.
 
 ## Navigation
 
